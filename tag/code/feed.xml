@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<rss version="2.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:media="http://search.yahoo.com/mrss/"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:georss="http://www.georss.org/georss">
+
+  <channel>
+    <title>
+      <![CDATA[  SciML  ]]>
+    </title>
+    <link> https://sciml.ai </link>
+    <description>
+      <![CDATA[  Website for SciML Scientific Machine Learning Organization  ]]>
+    </description>
+    <atom:link
+      href="https://sciml.ai/feed.xml"
+      rel="self"
+      type="application/rss+xml" />
+
+
+<item>
+  <title>
+    <![CDATA[  SciML Scientific Machine Learning Showcase  ]]>
+  </title>
+  <link> https://sciml.ai/showcase/index.html </link>
+  <guid> https://sciml.ai/showcase/index.html </guid>
+  <description>
+    <![CDATA[  Showcase of SciML Scientific Machine Learning applications  ]]>
+  </description>  
+    
+  <pubDate>Fri, 22 Mar 2019 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Staging Team</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
+    <![CDATA[  SciML: Scientific Machine Learning Roadmap  ]]>
+  </title>
+  <link> https://sciml.ai/roadmap/index.html </link>
+  <guid> https://sciml.ai/roadmap/index.html </guid>
+  <description>
+    <![CDATA[  SciML: Scientific Machine Learning Roadmap  ]]>
+  </description>  
+    
+  <pubDate>Fri, 22 Mar 2019 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Staging Team</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
+    <![CDATA[  Scientific Machine Learning Community  ]]>
+  </title>
+  <link> https://sciml.ai/community/index.html </link>
+  <guid> https://sciml.ai/community/index.html </guid>
+  <description>
+    <![CDATA[  This page describes the community pages, chatrooms, and forums used by the scientific machine learning community  ]]>
+  </description>  
+    
+  <pubDate>Fri, 22 Mar 2019 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Staging Team</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
+    <![CDATA[  SciML Scientific Machine Learning Governance  ]]>
+  </title>
+  <link> https://sciml.ai/governance/index.html </link>
+  <guid> https://sciml.ai/governance/index.html </guid>
+  <description>
+    <![CDATA[  Governance structure for the SciML Scientific Machine Learning open source software organization  ]]>
+  </description>  
+    
+  <pubDate>Fri, 22 Mar 2019 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Staging Team</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
+    <![CDATA[  SciML Scientific Machine Learning Challenge Problems and Datasets  ]]>
+  </title>
+  <link> https://sciml.ai/challenge/index.html </link>
+  <guid> https://sciml.ai/challenge/index.html </guid>
+  <description>
+    <![CDATA[  Challenge problems and research datasets for the Scientific Machine Learning &#40;SciML&#41;  ]]>
+  </description>  
+    
+  <pubDate>Fri, 22 Mar 2019 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Staging Team</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
+    <![CDATA[  SciML Scientific Machine Learning Citations  ]]>
+  </title>
+  <link> https://sciml.ai/citing/index.html </link>
+  <guid> https://sciml.ai/citing/index.html </guid>
+  <description>
+    <![CDATA[  Citations for the SciML Scientific Machine Learning software organization  ]]>
+  </description>  
+    
+  <pubDate>Fri, 22 Mar 2019 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Staging Team</atom:name>
+  </atom:author>
+        
+</item>
+</channel></rss>
